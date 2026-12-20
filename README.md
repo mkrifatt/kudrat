@@ -4,7 +4,7 @@ A cyberpunk-inspired portfolio for a Japan-based developer working with Java, Sp
 
 ## What’s inside
 
-- **Project archive:** NihongoLift (a locally verified, in-development prototype), Bazar Shodai, EagleSoft IT Solution, and Team Tracker.
+- **Project archive:** [NihongoLift](https://nihongolift.onrender.com/) (a live bilingual JLPT N5 learning app), Bazar Shodai, EagleSoft IT Solution, and Team Tracker.
 - **Project filters:** Browse all projects or filter by backend and frontend work.
 - **Skills and background:** My technical stack, career background, and a short Japanese introduction.
 - **Motion controls:** Pause the neon animations from the footer. The site also respects your system’s reduced-motion preference.
