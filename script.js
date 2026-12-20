@@ -56,7 +56,7 @@ const translations = [
   ['.card:nth-child(1) .card-top span:first-child', '01 // 公開プロジェクト'],
   ['.card:nth-child(1) .badge', '公開中'],
   ['.card:nth-child(1) > p', '英語・ベンガル語で学べるJLPT N5文法アプリ。10レッスン、練習問題50問、学習進捗の保存に対応しています。React、Spring Boot、PostgreSQLを使用しています。'],
-  ['.card.feature .client-link', '公開サイト ↗'],
+  ['.card.feature .nihongolift-live-link', '公開サイト ↗'],
   ['.card:nth-child(2) .card-top span:first-child', '02 // フルスタック'],
   ['.card:nth-child(2) > p', 'Reactのフロントエンド、Node.jsのバックエンド、MongoDBを使ったECプロジェクト。'],
   ['.card:nth-child(3) .card-top span:first-child', '03 // フロントエンド'],
