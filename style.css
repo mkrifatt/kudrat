@@ -625,3 +625,16 @@ html.reduce-motion {
         scroll-behavior: auto !important
     }
 }
+/* Language selector and compact desktop hero */
+.language-switch { display: flex; gap: 4px; align-items: center; }
+.language-switch button { border: 1px solid var(--line); border-radius: 3px; background: var(--panel); color: var(--dim); font: 700 .69rem var(--mono); padding: 6px 8px; cursor: pointer; }
+.language-switch button[aria-pressed="true"] { color: var(--mint); border-color: var(--mint); }
+.language-switch button:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+.about > div[hidden] { display: none; }
+@media (min-width: 801px) { .hero { min-height: 450px; padding-block: clamp(36px, 5vw, 64px); } }
+@media (max-width: 500px) { .language-switch { order: 2; } .language-switch button { padding: 4px 6px; } }
+@media (min-width: 801px) { .hero { padding-block: 24px 32px; } .hero h1 { font-size: clamp(3.5rem, 5.8vw, 5.2rem); } .hud { max-width: 380px; justify-self: end; } }
+/* Portfolio portrait */
+.portrait { aspect-ratio: 420 / 390; }
+.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.project-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 16px; }
