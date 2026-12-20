@@ -63,7 +63,7 @@ const translations = [
   ['.card:nth-child(3) > p', 'ITソリューション向けWebアプリのReactフロントエンド。'],
   ['.card:nth-child(4) .card-top span:first-child', '04 // フロントエンド'],
   ['.card:nth-child(4) > p', 'APIを使ってサッカーチームの情報を表示するReactプロジェクト。'],
-  ['.project-link', 'リポジトリを見る ↗'],
+  ['.project-link:not(.nihongolift-live-link)', 'リポジトリを見る ↗'],
   ['.client-link', 'クライアントのリポジトリ ↗'],
   ['.server-link', 'サーバーのリポジトリ ↗'],
   ['#stack .section-title .overline', '// 02 / ツールキット'],
